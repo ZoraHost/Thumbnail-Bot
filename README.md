@@ -1,0 +1,2 @@
+# Thumbnail-Bot
+Cuman Thumbnail
